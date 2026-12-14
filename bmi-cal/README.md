@@ -367,7 +367,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(
 
 ## OUTPUT
 
-
+![alt text](image.png)
 
 
 ## RESULT
