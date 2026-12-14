@@ -1,6 +1,7 @@
 # Ex06 BMI Calculator
 
-## AIM~
+
+## AIM
 To develop a responsive and interactive Body Mass Index (BMI) Calculator using React that allows users to input their height and weight, and calculates their BMI to categorize their health status (e.g., Underweight, Normal, Overweight, Obese).
 
 ## DESIGN STEPS
@@ -366,9 +367,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(
 
 
 ## OUTPUT
-
-![alt text](image.png)
-
+![alt text](<Screenshot 2026-12-14 101536.png>)
 
 ## RESULT
 The BMI Calculator successfully takes user input for height and weight, performs the BMI calculation in real-time using React state and event handling, and displays the BMI value along with the corresponding health category.
